@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WhatsApp click-to-chat</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app">
+    <header class="head">
+      <img src="icons/icon32.png" alt="" width="22" height="22">
+      <div>
+        <h1>واتساب مباشر</h1>
+        <p class="sub">WhatsApp click-to-chat</p>
+      </div>
+    </header>
+
+    <section class="card">
+      <label class="lbl" for="number">رقم للتجربة <span class="en">Test number</span></label>
+      <div class="row">
+        <input id="number" class="field" type="tel" dir="ltr" placeholder="01012345678">
+        <button id="openBtn" class="primary" type="button">فتح المحادثة</button>
+      </div>
+      <p id="preview" class="preview"></p>
+    </section>
+
+    <section class="card">
+      <label class="lbl" for="message">الرسالة المسبقة <span class="en">Prefilled message</span></label>
+      <textarea id="message" class="field" rows="4" placeholder="السلام عليكم، بخصوص استفساركم عن الوحدات..."></textarea>
+      <p class="hint">تُضاف تلقائيًا لأي محادثة تفتحها من القائمة أو من الزر.</p>
+    </section>
+
+    <section class="card">
+      <label class="lbl" for="country">كود الدولة <span class="en">Country code</span></label>
+      <input id="country" class="field narrow" type="text" inputmode="numeric" dir="ltr" value="20">
+      <p class="hint">20 لمصر. الأرقام المحلية تُحوّل تلقائيًا للصيغة الدولية.</p>
+    </section>
+
+    <p id="status" class="status"></p>
+
+    <footer class="foot">
+      <strong>طريقة الاستخدام:</strong> حدد رقمًا أو اضغط عليه بزر الفأرة الأيمن واختر «WhatsApp».
+      <span class="en">Select a number or right-click any number on a page, then pick WhatsApp.</span>
+    </footer>
+  </div>
+  <script src="demo-shim.js"></script>
+  <script src="normalize.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>واتساب كليك تو شات — جرّبها</title>
+<style>
+  :root{--bg:#0b1210;--card:#141c18;--line:#24322b;--text:#e9f3ec;--muted:#94a89c;--accent:#25d366}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(900px 420px at 60% -160px,#12291c,transparent 60%),var(--bg);
+    color:var(--text);font:15px/1.7 "Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;min-height:100vh}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;border-bottom:1px solid var(--line)}
+  .bar b{font-size:15px}
+  .bar span{display:block;font-size:12px;color:var(--muted)}
+  .bar a{color:var(--muted);font-size:12.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+  .bar a:hover{color:var(--accent);border-color:var(--accent)}
+  .stage{display:flex;justify-content:center;padding:26px 16px 16px}
+  .frame{width:400px;max-width:100%;background:#fff;border-radius:16px;overflow:hidden;
+    box-shadow:0 24px 60px rgba(0,0,0,.45);border:1px solid var(--line)}
+  iframe{width:100%;height:700px;border:0;display:block;background:#fff}
+  .note{max-width:680px;margin:0 auto 40px;color:var(--muted);font-size:12.5px;text-align:center;padding:0 20px;line-height:1.9}
+  .note b{color:var(--text);font-weight:600}
+  .note code{background:#101a14;border:1px solid var(--line);border-radius:6px;padding:1px 6px;direction:ltr;display:inline-block}
+</style>
+</head>
+<body>
+  <div class="bar">
+    <div>
+      <b>واتساب كليك تو شات (مصر)</b>
+      <span>نفس نافذة الإضافة، شغالة هنا كصفحة عادية</span>
+    </div>
+    <a href="https://github.com/ahmedsamydesigner-boop/whatsapp-click-to-chat-egypt" target="_blank" rel="noopener">GitHub</a>
+  </div>
+  <div class="stage">
+    <div class="frame"><iframe src="../popup.html" title="WhatsApp Click-to-Chat"></iframe></div>
+  </div>
+  <p class="note">
+    جرّب رقم زي <code>01012345678</code> أو <code>0233334444</code> وشوف الصيغة الدولية اللي بتظهر تحته.<br>
+    في الإضافة نفسها: كليك يمين على أي رقم في أي صفحة → <b>WhatsApp</b>، وبتفتح المحادثة بالرقم بالصيغة الدولية ومعها رسالتك المحفوظة.
+  </p>
+</body>
+</html>
